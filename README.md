@@ -1,0 +1,7 @@
+# Learning Bridge 2.0
+Open LearningBridge.xcodeproj in Xcode. Select your Apple Developer team under Signing & Capabilities; use the same bundle identifier as the installed app to preserve local progress. The original project identifier is com.learningbridge.family. iOS 17+. No dependencies.
+
+250 question records, eight subject areas, shuffled answer positions, numeric free response in practice, lesson cards, fraction explorer, 20 daily plans per profile, and response timing. Daily completion is manually confirmed, not measured study time. Existing UserDefaults keys retained; prior assessment scores may be biased. This is an expanded prototype, not a complete curriculum: several subjects have only a few questions, lesson cards are brief, no AI tutor or verified Irish curriculum mapping yet. Swift syntax parsed on Linux; Apple SDK compilation and device tests required.
+
+## Integrated studios build
+Includes interactive fraction bars, angle exploration, number slider, speech dictation and phonics word examples, sentence ordering, switch circuit model, supervised paper bridge, MapKit Ireland map, timeline ordering, command simulator, PencilKit canvas and reading samples. Map tiles may require internet. Open-ended answers require adult review. This is not a full curriculum: studios contain limited examples and are not all connected to the progress engine. No Python interpreter or online AI. Existing bundle identifier retained; change it for a separate installation. Apple SDK compilation must be verified on a Mac.
